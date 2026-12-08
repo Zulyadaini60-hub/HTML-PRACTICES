@@ -1,0 +1,233 @@
+/* 1. Basic Class Selectors */
+/* A class is defined with a dot (.) followed by the class name */
+body
+{background-color: white; font-family: sans-serif; font-size: larger;}
+
+.text-dark-brown{color: #291c0e;}
+
+.text-deep-coffee{color: #6e473b;}
+
+.text-warm-taupe{color: #a78d78;}
+
+.text-amazing-grey{color: #beb5a9;}
+
+.text-alabaster{color: #e1d4c2;}  
+
+.bg-deep-navy-blue
+{background-color: #181a2f; color: white; padding: 10px; border-radius: 10px;}
+
+.bg-midnight-blue
+{background-color: #242e49; color: white; padding: 10px; border-radius: 10px;}
+
+.bg-dusk-blue
+{background-color: #37415c; color: white; padding: 10px; border-radius: 10px;}
+
+.bg-light-salmon
+{background-color: #fda481; color: white; padding: 10px; border-radius: 10px;}
+
+.bg-deep-red
+{background-color: #b4182d; color: white; padding: 10px; border-radius: 10px;}
+
+.bg-burgundy
+{background-color: #54162b; color: white; padding: 10px; border-radius: 10px;}
+
+/* 3. FONT SIZE CLASSES */
+.font-small
+{font-size: 12px;}
+
+.font-medium
+{font-size: 18px;}
+
+.font-large
+{font-size: 24px;}
+
+.font-xl
+{font-size: 32px;}
+
+.font-xxl
+{font-size: 48px;}
+
+/* 4. FONT WEIGHT CLASSES */
+.weight-light
+{font-weight: 300;}
+
+.weight-normal
+{font-weight: 400;}
+
+.weight-bold
+{font-weight: 700;}
+
+.weight-bolder
+{font-weight: 900;}
+
+/* 5. TEXT ALIGNMENT CLASSES */
+.text-left
+{text-align: left;}
+
+.text-center
+{text-align: center;}
+
+.text-right
+{text-align: right;}
+
+.text-justify
+{text-align: justify;}
+
+/* 6. TEXT DECORATION CLASSES */
+.text-underline
+{text-decoration: underline;}
+
+.text-line-through 
+{text-decoration: line-through;}
+
+.text-overline
+{text-decoration: overline;}
+
+.text-none
+{text-decoration: none;}
+
+/* 7. TEXT TRANSFORM CLASSES */
+.text-lowercase
+{text-transform: lowercase;}
+
+.text-uppercase
+{text-transform: uppercase;}
+
+.text-capitalize
+{text-transform: capitalize;}
+
+/* 8. SPACING CLASSES (Margin & Padding) */
+/* Margin */
+.m-5{margin: 5px;}
+.m-10{margin: 10px;}
+.m-20{margin: 20px;}
+.m-30{margin: 30px;}
+
+.mt-5{margin-top: 5px;}
+.mt-10{margin-top: 10px;}
+.mt-20{margin-top: 20px;}
+
+.mb-5{margin-bottom: 5px;}
+.mb-10{margin-bottom: 10px;}
+.mb-20{margin-bottom: 20px;}
+
+.ml-5{margin-left: 5px;}
+.ml-10{margin-left: 10px;}
+.ml-20{margin-left: 20px;}
+
+.mr-5{margin-right: 5px;}
+.mr-10{margin-right: 10px;}
+.mr-20{margin-right: 20px;}
+
+.mx-auto{margin-left: auto; margin-right: auto;}
+
+/* Padding */
+.p-5{padding: 5px;}
+.p-10{padding: 10px;}
+.p-20{padding: 20px;}
+.p-30{padding: 30px;}
+
+.pt-5{padding-top: 5px;}
+.pt-10{padding-top: 10px;}
+.pt-20{padding-top: 20px;}
+
+.pb-5{padding-bottom: 5px;}
+.pb-10{padding-bottom: 10px;}
+.pb-20{padding-bottom: 20px;}
+
+.pl-5{padding-left: 5px;}
+.pl-10{padding-left: 10px;}
+.pl-20{padding-left: 20px;}
+
+.pr-5{padding-right: 5px;}
+.pr-10{padding-right: 10px;}
+.pr-20{padding-right: 20px;}
+
+/* 9. BORDER CLASSES */
+.border
+{border: 2px solid #333;}
+
+.border-black
+{border: 2px solid #0c011f;}
+
+.border-obsidian
+{border: 2px solid #2b0128;}
+
+.border-maroon
+{border: 2px solid #6d0122;}
+
+.border-dashed
+{border: 2px dashed #333;}
+
+.border-dotted
+{border: 2px dotted #333;}
+
+.border-double
+{border: 4px double #333;}
+
+.border-none
+{border: none;}
+
+/* 10. BORDER RADIUS CLASSES (Rounded Corners) */
+.rounded
+{border-radius: 10px;}
+
+.rounded-lg
+{border-radius: 20px;}
+
+.rounded-xl
+{border-radius: 30px;}
+
+.rounded-full
+{border-radius: 50%;}
+
+.rounded-circle
+{border-radius: 50%; width: 100px; height: 100px; display: inline-block; text-align: center; line-height: 100px;}
+
+/* 11. WIDTH & HEIGHT CLASSES */
+.w-25{width: 25%;}
+.w-50{width: 50%;}
+.w-75{width: 75%;}
+.w-100{width: 100%;}
+
+.w-100px{width: 100px;}
+.w-200px{width: 200px;}
+.w-300px{width: 300px;}
+
+.h-50px{height: 50px;}
+.h-100px{height: 100px;}
+.h-150px{height: 150px;}
+.h-200px{height: 200px;}
+
+/* 12. DISPLAY CLASSES */
+.d-block{display: block;}
+.d-inline{display: inline;}
+.d-inline-block{display: inline-block;}
+.d-none{display: none;}
+.d-flex{display: flex;}
+.d-grid{display: grid;}
+
+/* 13. FLEXBOX CLASSES */
+.flex-row{display: flex; flex-direction: row;}
+.flex-column{display: flex; flex-direction: column;}
+.flex-wrap{display: flex; flex-wrap: wrap;}
+.flex-nowrap{display: flex; flex-wrap: nowrap;}
+.justify-start{display: flex; justify-content: flex-start;}
+.justify-center{display: flex; justify-content: center;}
+.justify-end{display: flex; justify-content: flex-end;}
+.justify-between{display: flex; justify-content: space-between;}
+.justify-around{display: flex; justify-content: space-around;}
+.items-start{display: flex; align-items: flex-start;}
+.items-center{display: flex; align-items: center;}
+.items-end{display: flex; align-items: flex-end;}
+.flex-gap-10{gap: 10px;}
+.flex-gap-20{gap: 20px;}
+
+/* 14. GRID CLASSES */
+.grid-2{display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;}
+.grid-3{display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;}
+.grid-4{display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px;}
+.grid-1-2{display: grid; grid-template-columns: 1fr 2fr; gap: 10px;}
+.grid-2-1{display: grid; grid-template-columns: 2fr 1fr; gap: 10px;}
+
+/* 15. SHADOW CLASSES */
